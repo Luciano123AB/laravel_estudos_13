@@ -7,10 +7,11 @@
     <title>Document</title>
 </head>
 <body>
-    <p>Welcome!</p>
+    <h3>Página de Laravel</h3>
 
-    @livewire('counter')
-    @livewire('counter')
+    <livewire:counter />
+
+    {{-- OU --}}
     @livewire('counter')
 </body>
 </html>
