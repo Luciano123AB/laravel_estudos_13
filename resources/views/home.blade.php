@@ -2,20 +2,5 @@
     <div class="display-6 text-center">LIVEWIRE</div>
     <hr>
 
-    @livewire('counter')
-
-    {{--  --}}
-    {{-- <livewire:counter /> --}}
-
-    <hr>
-
-    <p>INLINE COMPONENT</p>
-
-    @php
-        
-        $php_value = "Valor em PHP";
-
-    @endphp
-
-    <livewire:inline-component value="Valor direto" :php_value="$php_value" />
+    <livewire:properties-component value03="Valor literal" :value04="$value04" />
 </x-layouts.main-layout>
