@@ -2,5 +2,5 @@
     <div class="display-6 text-center">LIVEWIRE</div>
     <hr>
 
-    <livewire:properties-component value03="Valor literal" :value04="$value04" />
+    @livewire("form-component")
 </x-layouts.main-layout>
